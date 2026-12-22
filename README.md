@@ -12,13 +12,15 @@ Rotate and zoom the model, then pick one of six places for a close-up, a short n
 Each diorama is a single HTML file with everything inside, voice included. You can also download it and open it without a connection.
 It needs a browser with WebGL 2, on a computer or a phone.
 
-**In italiano:** due diorami 3D interattivi, la Puglia e la città di Bari, ognuno in un solo file con sei luoghi da visitare. La narrazione è in inglese.
+**In italiano:** due diorami 3D interattivi, la Puglia e la città di Bari, ognuno in un solo file con sei luoghi da visitare. Testi e sottotitoli sono in italiano se lo è il browser, oppure con il link «Leggi in italiano». La voce è in inglese.
 
 ## Controls
 
 - Drag to rotate, scroll or pinch to zoom.
 - Click a marker or a name to visit a place, or press 1 to 6.
+- Press play, or the space bar, to visit all six places one after another.
 - Press Esc to go back to the whole model.
+- The text on screen is in English or Italian, following your browser; the link next to the credits switches it. The voice is in English.
 
 ## License
 
