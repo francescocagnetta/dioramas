@@ -8,7 +8,8 @@ These works are inside the diorama files. The license in [LICENSE](LICENSE) does
 | [meshoptimizer](https://github.com/zeux/meshoptimizer) decoder | Copyright (c) 2016-2026 Arseny Kapoulkine | MIT, text below |
 | [Ibarra Real Nova](https://github.com/googlefonts/ibarrareal) typeface | Copyright 2007 The Ibarra Real Nova Project Authors | [SIL Open Font License 1.1](https://openfontlicense.org) |
 | Sky and surface photographs | [Poly Haven](https://polyhaven.com) | CC0 |
-| Synthetic voice, made with [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) | OpenBMB | Apache License 2.0 |
+| Synthetic voice in English, made with [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) | OpenBMB | Apache License 2.0 |
+| Synthetic voice in Italian, made with [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) | Qwen team, Alibaba Cloud | Apache License 2.0 |
 
 ## MIT License
 
